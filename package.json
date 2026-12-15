@@ -51,7 +51,7 @@
 		"@commitlint/cli": "21.3.0",
 		"@commitlint/config-angular": "21.3.0",
 		"@release-it/conventional-changelog": "^12.0.0",
-		"@types/node": "26.6.11",
+		"@types/node": "26.6.12",
 		"@vitest/coverage-v8": "5.1.2",
 		"eslint": "^10.0.0",
 		"eslint-plugin-perfectionist": "5.14.0",
